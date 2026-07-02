@@ -1,0 +1,1 @@
+Upload the contents of this folder to GitHub Pages, Netlify, or any static host. Open index.html locally to preview.
